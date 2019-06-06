@@ -1,6 +1,6 @@
 This is PSRC's implementation of populationsim. For full documentation visit the [primary populationsim repository](https://github.com/RSGInc/populationsim)
 
-This wiki documents the usage of populationsim to create synthetic populations for use in (Soundcast)[https://github.com/psrc/soundcast] and (Urbansim)[https://github.com/psrc/urbansim] at PSRC.
+This wiki documents the usage of populationsim to create synthetic populations for use in [Soundcast](https://github.com/psrc/soundcast) and [Urbansim](https://github.com/psrc/urbansim) at PSRC.
 
 # Sythetic Population 2017
 As of late 2018, Census data is not completely available for year 2017. Until this data is available, test runs of population synthesis are being conducted to test/build the code for generating a new population input for PSRC models. The steps below should be followed to generate a population as data becomes available. 
