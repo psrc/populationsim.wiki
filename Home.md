@@ -1,4 +1,4 @@
-This is PSRC's implementation of populationsim. For full documentation visit the [primary populationsim repository] (https://github.com/RSGInc/populationsim)
+This is PSRC's implementation of populationsim. For full documentation visit the [primary populationsim repository](https://github.com/RSGInc/populationsim)
 
 This wiki documents the usage of populationsim to create synthetic populations for use in (Soundcast)[https://github.com/psrc/soundcast] and (Urbansim)[https://github.com/psrc/urbansim] at PSRC.
 
