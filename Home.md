@@ -22,3 +22,9 @@ This same directory should contain a file `geo_cross_walk.csv` that defines the 
 
 ## Prepare Control Totals
 Control totals should be created at the smallest level of geography available. These values are used to determine how much seed samples should be added to match the known aggregate household/population makeup of a specific area. Control totals are generated from Census 5-year ACS data, and compiled using the [census_getter](https://github.com/psrc/census_getter) tool, which uses a code framework similar to populationsim. 
+
+## Run populationsim
+To run populationsim for PSRC application, navigate to the `psrc' subidrectory and run `python run_populationsim.py`. This will build the synthetic person and household files
+
+## Adjust for Population Targets
+In early testing, results easily matched household totals by block group, but were often off for person totals, likely due to large average household sizes in the category of HHSIZE >= 7. Initial results for 2017 populations, for instance, showed a difference of about 50,000 (~1% difference). The script [**balance_pop.py**](https://github.com/psrc/populationsim/blob/master/psrc/balance_pop.py) corrects for this, as a post-process after intial synthetic populations & households are produced. 
