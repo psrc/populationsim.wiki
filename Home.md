@@ -7,7 +7,7 @@ ACS and PUMS data is available for 2017 and will be used as the basis for a synt
 
 ## Prepare PUMS Seed Data
 The Census conducts a rolling survey of household and persons through the PUMS. These detailed individual records are the "seed" data that is replicated to hit control totals at various geographies. PUMS data is available at the scale of a PUMA, which is a geography that often includes multiple Census tracts. To prepare PUMS data as an input for populationsim:
-* (Download the latest **5-year ACS** data)[https://www.census.gov/programs-surveys/acs/data/pums.html]
+* [Download the latest **5-year ACS** data](https://www.census.gov/programs-surveys/acs/data/pums.html)
     * From CSV format, download both:
         * Washington Population Records
         * Washington Housing Unit Records
@@ -21,4 +21,4 @@ The Census conducts a rolling survey of household and persons through the PUMS. 
 This same directory should contain a file `geo_cross_walk.csv` that defines the relationship between `block_group_id` and `PUMA`. An additional column for `region` is also used, with 1 indicating its location in the PSRC region. Since we already filtered the data previously, this column is redundant, but still included for now. 
 
 ## Prepare Control Totals
-Control totals should be created at the smallest level of geography available. These values are used to determine how much seed samples should be added to match the known aggregate household/population makeup of a specific area. Control totals are generated from Census 5-year ACS data, and compiled using the (census_getter)[https://github.com/psrc/census_getter] tool, which uses a code framework similar to populationsim. 
+Control totals should be created at the smallest level of geography available. These values are used to determine how much seed samples should be added to match the known aggregate household/population makeup of a specific area. Control totals are generated from Census 5-year ACS data, and compiled using the [census_getter](https://github.com/psrc/census_getter) tool, which uses a code framework similar to populationsim. 
