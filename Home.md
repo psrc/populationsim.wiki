@@ -2,8 +2,8 @@ This is PSRC's implementation of populationsim. For full documentation visit the
 
 This wiki documents the usage of populationsim to create synthetic populations for use in [Soundcast](https://github.com/psrc/soundcast) and [Urbansim](https://github.com/psrc/urbansim) at PSRC.
 
-# Sythetic Population 2017
-As of late 2018, Census data is not completely available for year 2017. Until this data is available, test runs of population synthesis are being conducted to test/build the code for generating a new population input for PSRC models. The steps below should be followed to generate a population as data becomes available. 
+# Synthetic Population 2017
+ACS and PUMS data is available for 2017 and will be used as the basis for a synthetic population until updates can be made for a 2018 population. The following instructions describe the process to update a synthetic population using populationsim. 
 
 ## Prepare PUMS Seed Data
 The Census conducts a rolling survey of household and persons through the PUMS. These detailed individual records are the "seed" data that is replicated to hit control totals at various geographies. PUMS data is available at the scale of a PUMA, which is a geography that often includes multiple Census tracts. To prepare PUMS data as an input for populationsim:
