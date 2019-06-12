@@ -32,3 +32,6 @@ In early testing, results easily matched household totals by block group, but we
 One person is removed or added to each household, for however many records are missing/needed for a block group. For instance, if 15 people are needed for one block group, the top 15 largest households (from the initial synthetic household file) are selected as a clone/removal pool. Within that pool of 15 unique households, 15 persons are randomly removed from each, so that the new total of the synethtic population will equal the target. This script does not descriminate on who is selected, so it is possible this procedure should be cleaned up to ensure a household head is not removed, for instance. 
 
 After removing persons from households, the synthetic household is updated with a newly calculated household size and snythetic population records are updated. These adjusted numbers should match the exact ACS targets for both households and persons. Initial testing indicated very little shift to marginal distribution matches after this adjustment. 
+
+# Group Quarters 2018
+In addition to overall population, group quarters populations are synthesized, assuming a household size of 1. 
