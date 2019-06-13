@@ -26,6 +26,12 @@ Control totals should be created at the smallest level of geography available. T
 ## Run populationsim
 To run populationsim for PSRC application, navigate to the `psrc' subidrectory and run `python run_populationsim.py`. This will build the synthetic person and household files
 
+## Outputs
+Outputs from populationsim runs as described above are available at `R:\SyntheticPopulation_2018\populationsim_outputs`. These include:
+- summary_block_group_id.csv
+- synthetic_households.csv
+- synethetic_persons.csv
+
 ## Adjust for Population Targets
 In early testing, results easily matched household totals by block group, but were often not matching person totals, likely due to large average household sizes in the category of HHSIZE >= 7. Initial results for 2017 populations, for instance, showed a difference of about 50,000 (~1% difference). The script [**balance_pop.py**](https://github.com/psrc/populationsim/blob/master/psrc/balance_pop.py) corrects for this, as a post-process after intial synthetic populations & households are produced. For each block group, persons are either added or removed from the largest households until the target ACS population is reached. 
 
@@ -34,4 +40,6 @@ One person is removed or added to each household, for however many records are m
 After removing persons from households, the synthetic household is updated with a newly calculated household size and snythetic population records are updated. These adjusted numbers should match the exact ACS targets for both households and persons. Initial testing indicated very little shift to marginal distribution matches after this adjustment. 
 
 # Group Quarters 2018
-In addition to overall population, group quarters populations are synthesized, assuming a household size of 1. 
+In addition to overall population, group quarters populations are synthesized, assuming a household size of 1. Inputs for populationsim are stored at `R:\SyntheticPopulation_2018\group_quarters\input_files`. Some pre-processing was done to generate the OFM control totals, based on PUMA-level distributions. Group quarters data is sparse, so the smallest level of control geography for person/household detail are available at the PUMA level. Group quarters totals are however available for each block group from OFM. For synethtic group quarters persons/households, shares are maintained from each block group's PUMA. This helps somewhat, since dorms (UW Seattle) are quite different than military bases, assisted living facilities, and other group quarters locations in different parts of the region, which have significantly different demographic profiles. 
+
+Results for synthesized household/person files are available at `R:\SyntheticPopulation_2018\group_quarters\output_files`. The records should be appended to the full synethtic populations described above. 
