@@ -3,7 +3,7 @@ This is PSRC's implementation of populationsim. For full documentation visit the
 This wiki documents the usage of populationsim to create synthetic populations for use in [Soundcast](https://github.com/psrc/soundcast) and [Urbansim](https://github.com/psrc/urbansim) at PSRC.
 
 # Synthetic Population 2018
-ACS, PUMS, and OFM data are used to generate a list of synthetic households and persons for each block group in the PSRC region. Individual persons and households meet control levels and distributions at various levels of geography, including block groups. For instance, ACS may be available for gender (% male or female) at a tract level, but not at smaller geographies like block groups. The synethesize ensures that totals are matched at the smallest level of geography available, across multiple characteristics simultaneously. Target/control data is taken from the ACS and OFM data, will PUMS data is used as the individual records which are cloned to hit aggregate targets. 
+ACS, PUMS, and OFM data are used to generate a list of synthetic households and persons for each block group in the PSRC region. Individual persons and households meet control levels and distributions at various levels of geography, including block groups. For instance, ACS may be available for gender (% male or female) at a tract level, but not at smaller geographies like block groups. The synethesizer ensures that totals are matched at the smallest level of geography available, across multiple characteristics simultaneously. Target/control data is taken from the ACS and OFM data, will PUMS data is used as the individual records which are cloned to hit aggregate targets. 
 
 ## Prepare PUMS Seed Data
 The Census conducts a rolling survey of household and persons through the PUMS. These detailed individual records are the "seed" data that is replicated to hit control totals at various geographies. PUMS data is available at the scale of a PUMA, which is a geography that often includes multiple Census tracts. To prepare PUMS data as an input for populationsim:
@@ -24,7 +24,7 @@ This same directory should contain a file `geo_cross_walk.csv` that defines the 
 Control totals should be created at the smallest level of geography available. These values are used to determine how much seed samples should be added to match the known aggregate household/population makeup of a specific area. Control totals are generated from Census 5-year ACS data, and compiled using the [census_getter](https://github.com/psrc/census_getter) tool, which uses a code framework similar to populationsim. 
 
 ## Run populationsim
-To run populationsim for PSRC application, navigate to the `psrc' subidrectory and run `python run_populationsim.py`. This will build the synthetic person and household files
+To run populationsim for PSRC application, navigate to the `psrc' subdirectory and run `python run_populationsim.py`. This will build the synthetic person and household files
 
 ## Standard Outputs
 Initial standard outputs from populationsim runs as described above are available at `R:\SyntheticPopulation_2018\populationsim_outputs`. These include:
