@@ -20,6 +20,8 @@ The Census conducts a rolling survey of household and persons through the PUMS. 
 
 This same directory should contain a file `geo_cross_walk.csv` that defines the relationship between `block_group_id` and `PUMA`. An additional column for `region` is also used, with 1 indicating its location in the PSRC region. Since we already filtered the data previously, this column is redundant, but still required. 
 
+**Alternatively**, use [PSRC's Census Getter tool](https://github.com/psrc/census_getter/tree/dev) to download data from the Census API in the proper format. See the `example_psrc` folder for the setup used for 2018.
+
 ## Prepare Control Totals
 Control totals should be created at the smallest level of geography available. These values are used to determine how much seed samples should be added to match the known aggregate household/population makeup of a specific area. Control totals are generated from Census 5-year ACS data, and compiled using the [census_getter](https://github.com/psrc/census_getter) tool, which uses a code framework similar to populationsim. 
 
