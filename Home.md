@@ -44,7 +44,7 @@ Since people have been moved to new household in this process, we have generated
 Adjusted synthetic population and household files, and updated PUMS samples for 2018 are available here: `R:\e2projects_two\2018_base_year\synthetic_population`
 
 ## Final Output
-The adjusted synthetic files require additional columns for joining with parcels in urbansim. This is done with [a notebook in psrc/notebooks](https://github.com/psrc/populationsim/blob/master/psrc/notebooks/finalize_synthetic_population_hh.ipynb).
+The adjusted synthetic files require additional columns for joining with parcels in urbansim. This is done with [a notebook in psrc/notebooks](https://github.com/psrc/populationsim/blob/master/psrc/notebooks/Finalize%20Synthetic%20Population.ipynb).
 
 The final files are available here:
 - R:\e2projects_two\2018_base_year\synthetic_population\final_output\adjusted_synthetic_households.csv
